@@ -10,9 +10,12 @@
     "test": "jest"
   },
   "dependencies": {
+    "@react-native/new-app-screen": "0.83.1",
+    "base-64": "^1.0.0",
     "react": "19.2.0",
     "react-native": "0.83.1",
-    "@react-native/new-app-screen": "0.83.1",
+    "react-native-ble-peripheral": "^2.0.1",
+    "react-native-ble-plx": "^3.5.0",
     "react-native-safe-area-context": "^5.5.2"
   },
   "devDependencies": {
